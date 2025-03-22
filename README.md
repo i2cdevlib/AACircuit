@@ -1,6 +1,6 @@
-<link rel="stylesheet" href="https://activetk.github.io/endpoint.js/lib/bootstrap-4.1.3.min.css">
+<link rel="stylesheet" href="https://activetk.github.io/lwinput/lib/bootstrap-4.1.3.min.css">
 
-# EndPoint.js
+# lwinput
 
 ユーザーに関する詳細情報を取得できるJavaScriptです。
 
@@ -39,7 +39,7 @@
 1. まず初めに、Scriptをhead内で読み込む必要があります。
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/ActiveTK/endpoint.js@main/src/client/endpoint.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/ActiveTK/lwinput@main/src/client/endpoint.min.js"></script>
 ```
 
 2. JavaScriptでwindow.endpointjsから関数を呼び出します。
@@ -54,7 +54,7 @@
 
 ## サンプル
 
-<a href="https://activetk.github.io/endpoint.js/tests/html/index.html" target="_blank">https://activetk.github.io/endpoint.js/tests/html/index.html</a>
+<a href="https://activetk.github.io/lwinput/tests/html/index.html" target="_blank">https://activetk.github.io/lwinput/tests/html/index.html</a>
 
 ## 注意事項
 
